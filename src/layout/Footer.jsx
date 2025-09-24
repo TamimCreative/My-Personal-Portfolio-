@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 import {
   FaFacebookF,
   FaInstagram,
-  FaTwitter,
+  FaLinkedinIn,
   FaYoutube,
 } from "react-icons/fa";
 
@@ -88,6 +88,7 @@ function Footer() {
             Connect With Me
           </h3>
           <div className="flex space-x-8 text-indigo-300 text-2xl md:text-3xl">
+            {/* Facebook */}
             <a
               href="#"
               className="hover:text-purple-400 transition-transform duration-300 hover:scale-110 shadow-md"
@@ -98,6 +99,7 @@ function Footer() {
               <FaFacebookF />
             </a>
 
+            {/* Instagram */}
             <a
               href="#"
               className="hover:text-purple-400 transition-transform duration-300 hover:scale-110 shadow-md"
@@ -108,19 +110,21 @@ function Footer() {
               <FaInstagram />
             </a>
 
+            {/* LinkedIn (Twitter replaced) */}
             <a
-              href="#"
-              className="hover:text-purple-400 transition-transform duration-300 hover:scale-110 shadow-md"
-              aria-label="Twitter"
+              href="https://www.linkedin.com/in/tamim-ahamed-b983ab386/"
+              className="hover:text-blue-500 transition-transform duration-300 hover:scale-110 shadow-md"
+              aria-label="LinkedIn"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <FaTwitter />
+              <FaLinkedinIn />
             </a>
 
+            {/* YouTube */}
             <a
-              href="#"
-              className="hover:text-purple-400 transition-transform duration-300 hover:scale-110 shadow-md"
+              href="https://www.youtube.com/@TamimArtLens"
+              className="hover:text-red-600 transition-transform duration-300 hover:scale-110 shadow-md"
               aria-label="YouTube"
               target="_blank"
               rel="noopener noreferrer"
